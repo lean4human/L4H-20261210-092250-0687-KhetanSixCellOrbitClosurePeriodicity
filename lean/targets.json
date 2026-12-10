@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-092250-0687-KhetanSixCellOrbitClosurePeriodicity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $F\\subseteq\\mathbb{Z}^2$ be a six-element tile whose differences $F-F$ generate $\\mathbb{Z}^2$ as an additive group. For every given exact $F$-tiling with anchor set $T\\subseteq\\mathbb{Z}^2$, does the shift orbit closure of its indicator $\\mathbf{1}_T$ contain the indicator $\\mathbf{1}_U$ of an exact $F$-tiling $U$ that is $1$-periodic?\n\nHere $1$-periodic means that there is some $v\\in\\mathbb{Z}^2\\setminus\\{0\\}$ such that $x+v\\in U$ if and only if $x\\in U$ for every $x\\in\\mathbb{Z}^2$.",
+          "title": "Khetan’s six-cell question on 1-periodicity in a tiling orbit closure",
+          "value": "Six cells are the remaining case in Khetan’s comparison of tile sizes below the eight-cell counterexample. The question decides the smallest size at which orbit-closure 1-periodicity can fail for a tile of full integer affine span."
+        },
+        "zh": {
+          "statement": "设 $F\\subseteq\\mathbb{Z}^2$ 恰有六个格点，且差集 $F-F$ 生成整个加法群 $\\mathbb{Z}^2$。给定任意一个以 $T\\subseteq\\mathbb{Z}^2$ 为平移锚点集的精确 $F$-铺砌，问其指示函数 $\\mathbf{1}_T$ 的平移轨道闭包中，是否包含某个一周期的精确 $F$-铺砌 $U$ 的指示函数 $\\mathbf{1}_U$？\n\n这里的一周期是指存在 $v\\in\\mathbb{Z}^2\\setminus\\{0\\}$，使得对每个 $x\\in\\mathbb{Z}^2$，都有 $x+v\\in U$ 当且仅当 $x\\in U$。",
+          "title": "Khetan 的六格铺砌轨道闭包的一周期性问题",
+          "value": "在 Khetan 构造的八格反例以下，六格是唯一尚待判定的格数。这个问题决定了在差集生成整个整数格的条件下，铺砌轨道闭包可能不含一周期铺砌的最小格数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Abhishek Khetan"
+        ],
+        "locator": "§3.5, p. 27, the open case |F| = 6 of Conjecture 2 (p. 4). See Definitions 1.2–1.6, pp. 2–3, and equation (1.1), p. 3.",
+        "path": "README.md",
+        "prior_credit": "Abhishek Khetan isolates the six-cell case in §3.5. The cited TrureTuring Lean theorem proves that the given exact tiling itself has a nonzero period, shared by every point of its orbit closure. The given tiling belongs to its orbit closure as the zero shift.",
+        "revision": "1e583fcd0e2273e0ad0470f41a9a082b8aad55a5",
+        "sha256": "97f0a994707509fa6d69a247f38b8ae15bb234bc746975998590262ce98a3c8b"
+      },
+      "state": "preparing",
+      "target_digest": "bc9ff3294abdb1a54970279203c61951bdd31133fd4076a30171c2588cbee8d2"
+    }
+  }
 }
