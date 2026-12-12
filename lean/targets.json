@@ -24,6 +24,30 @@
           "value": "在 Khetan 构造的八格反例以下，六格是唯一尚待判定的格数。这个问题决定了在差集生成整个整数格的条件下，铺砌轨道闭包可能不含一周期铺砌的最小格数。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero shift is permitted in the orbit. The period vector must be nonzero, and its membership equivalence holds at every point. An exact tiling is a premise for each input anchor set, which also witnesses tileability of the tile.",
+        "correspondence": {
+          "conclusion": "There exists an anchor set that covers with the same tile, whose indicator belongs to the shift orbit closure of the input indicator, and that is invariant under translation by some nonzero lattice vector.",
+          "correspondence": "The source uses subtraction in the shift and Lean uses addition. Negating the shift parameter preserves the orbit. The two-symbol alphabet is a closed discrete subspace of the naturals, and the product topology induces the same closure on these binary configurations.",
+          "definitions": "Definitions One point Two through One point Six give nonzero periodicity, shift orbit closure, full additive difference span, finite tiles, and unique exact coverage. Equation One point One expresses coverage by a finite sum of indicators.",
+          "hypotheses": "The tile is a finite subset of the integer plane with exactly six cells. Its differences generate the entire additive lattice. The arbitrary input anchor set covers every lattice point exactly once by translates of that tile.",
+          "reviewer": "site-review-5dyGxzh3sQTNVJrnG-ze8nJDbWIAO4lahRnCxF0ejOo",
+          "scope": "The target states the positive direction of the six-cell question explicitly left open by Khetan. The separate eight-cell result addresses unrestricted tile size. The later fixed formal theorem establishes a period of the input tiling itself.",
+          "source_statement": "Conjecture Two on page four asks for a one-periodic tiling in the orbit closure of every given tiling. The opening of Section Three and the final sentences of its fifth subsection explicitly isolate the six-cell case."
+        },
+        "dependencies": "The frozen target imports Mathlib and defines its lattice, difference span, indicator and exact cover. The paper supplies the mathematical definitions. The separate citation of the fixed Trureturing theorem supplies a solution in the positive direction.",
+        "domains": "Tiles are finite subsets of two integer coordinates, anchor sets are predicates on all lattice points, and both shifts and periods range over the same lattice. The natural-valued indicators take precisely the two allowed values when their corresponding membership cases occur.",
+        "evidence": {
+          "audit_sha256": "55d4db7392fe4a038c22934b672abdf40ce8b32bec8fd3f043175e9871cce1e0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fad227eb6f9181d2a0c8fd6ac8874c8bf07b49646102789089013a1162171950"
+        },
+        "nonvacuity": "The rectangle with three columns and two rows has six cells, its differences include both coordinate unit vectors, and the anchors at integer multiples of three and two in the respective coordinates give an exact tiling.",
+        "preparer": "site-publication-81189aacb9a6c8657efa891eb339bd9beed54f60",
+        "reviewer": "site-review-5dyGxzh3sQTNVJrnG-ze8nJDbWIAO4lahRnCxF0ejOo",
+        "source_sha256": "306236091f7ad3a540172c3b80d696e0dd2166bf08ab367878d94414637aa249",
+        "target_digest": "bc9ff3294abdb1a54970279203c61951bdd31133fd4076a30171c2588cbee8d2"
+      },
       "source": {
         "authors": [
           "Abhishek Khetan"
@@ -34,7 +58,7 @@
         "revision": "81189aacb9a6c8657efa891eb339bd9beed54f60",
         "sha256": "306236091f7ad3a540172c3b80d696e0dd2166bf08ab367878d94414637aa249"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bc9ff3294abdb1a54970279203c61951bdd31133fd4076a30171c2588cbee8d2"
     }
   }
