@@ -28,11 +28,11 @@
         "authors": [
           "Abhishek Khetan"
         ],
-        "locator": "§3.5, p. 27, the open case |F| = 6 of Conjecture 2 (p. 4). See Definitions 1.2–1.6, pp. 2–3, and equation (1.1), p. 3.",
+        "locator": "Section Three, subsection Five, on page twenty-seven, where Khetan leaves the six-cell case of Conjecture Two open. Conjecture Two is on page four. Definitions One point Two and One point Three are on page two. Definitions One point Four through One point Six and Equation One point One are on page three.",
         "path": "README.md",
-        "prior_credit": "Abhishek Khetan isolates the six-cell case in §3.5. The cited TrureTuring Lean theorem proves that the given exact tiling itself has a nonzero period, shared by every point of its orbit closure. The given tiling belongs to its orbit closure as the zero shift.",
-        "revision": "1e583fcd0e2273e0ad0470f41a9a082b8aad55a5",
-        "sha256": "97f0a994707509fa6d69a247f38b8ae15bb234bc746975998590262ce98a3c8b"
+        "prior_credit": "Abhishek Khetan posed the six-cell question in the second arXiv version of his paper. The cited TrureTuring Lean theorem proves that each given exact tiling under the stated hypotheses has a nonzero period. The given tiling lies in its own shift orbit closure via the zero shift and is the required periodic witness.",
+        "revision": "81189aacb9a6c8657efa891eb339bd9beed54f60",
+        "sha256": "306236091f7ad3a540172c3b80d696e0dd2166bf08ab367878d94414637aa249"
       },
       "state": "preparing",
       "target_digest": "bc9ff3294abdb1a54970279203c61951bdd31133fd4076a30171c2588cbee8d2"
